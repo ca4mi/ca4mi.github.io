@@ -75,9 +75,10 @@ body.dark .wd { --wd-bg: #14161a; --wd-card: #1c1f24; --wd-line: #2c313a;
   {{ with $d.shows }}
   <div class="wd-grid">
     {{ range . }}
-    <div class="wd-card">
+    <div class="wd-card wd-poster">
       {{ if .cover }}<img src="{{ .cover }}" alt="{{ .title }}" loading="lazy">
       {{ else }}<div class="wd-ph">{{ substr .title 0 1 }}</div>{{ end }}
+      {{ if .rating }}<span class="wd-rate">{{ .rating }}/10</span>{{ end }}
       <div class="wd-meta">
         <div class="wd-name">{{ .title }}</div>
         <span class="wd-chip">{{ .status }}</span>
