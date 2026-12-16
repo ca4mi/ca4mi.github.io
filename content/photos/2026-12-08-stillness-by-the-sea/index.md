@@ -7,7 +7,7 @@ categories: ["Photography"]
 ShowToc: false
 TocOpen: false
 cover:
-  image: "images/CDL_4351.avif"
+  image: "images/CDL_4441.avif"
   relative: true 
 ---
 ![photo 1](images/CDL_4441.avif)
