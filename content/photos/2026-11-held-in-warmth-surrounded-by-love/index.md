@@ -1,8 +1,8 @@
 ---
 author: "ca4mi"
-title: "Mosu"
+title: "Held in warmth, surrounded by love"
 date: "2026-11-21"
-description: "Mosu with cats"
+description: "Held in warmth, surrounded by love"
 categories: ["Photography"]
 ShowToc: false
 TocOpen: false
