@@ -17,7 +17,7 @@ body.dark .wd { --wd-line: #2c313a; --wd-mut: #98a2b3; --wd-ink: #e7e9ee;
   {{ range .Pages.ByWeight }}
   <article class="wd-item">
     <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-    <p class="wd-sum">{{ .Params.summary }}</p>
+    <p class="wd-sum">{{ .RawSummary }}</p>
     {{ with .Params.snapshot }}<p class="wd-snap">Data snapshot: {{ . }} (+08)</p>{{ end }}
   </article>
   {{ end }}

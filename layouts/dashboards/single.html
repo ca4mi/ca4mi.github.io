@@ -65,7 +65,7 @@ body.dark .wd { --wd-bg: #14161a; --wd-card: #1c1f24; --wd-line: #2c313a;
 {{ $d := .Params.data }}
 <article class="wd">
   <h1 class="wd-title">{{ .Title }} <span class="wd-chip">snapshot</span></h1>
-  <p class="wd-sum">{{ .Params.summary }}</p>
+  <p class="wd-sum">{{ .RawSummary }}</p>
 
   {{ with $d.stats }}
   <div class="wd-stats">
