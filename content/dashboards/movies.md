@@ -1,14 +1,14 @@
 ---
 title: "Movies & TV"
 date: 2026-10-27T15:57:48+08:00
-lastmod: 2026-11-29T12:31:20+08:00
-summary: "9 titles · avg 5.6/10"
+lastmod: 2026-12-18T20:13:08+08:00
+summary: "10 titles · avg 5.6/10"
 weight: 2
-snapshot: "2026-11"
+snapshot: "2026-12"
 data:
   stats:
-    - {k: "Media", v: "9"}
-    - {k: "Movies", v: "7"}
+    - {k: "Media", v: "10"}
+    - {k: "Movies", v: "8"}
     - {k: "Series", v: "2"}
     - {k: "Avg rating", v: "5.6/10"}
   movies:
