@@ -29,7 +29,7 @@ params:
   tocopen: false
 
   assets:
-    favicon: "/static/favicon.ico"
+    favicon: "favicon.ico"
 
   profileMode:
     enabled: true
