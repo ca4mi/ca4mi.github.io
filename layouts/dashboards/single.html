@@ -73,9 +73,16 @@
   </div>
   {{ end }}
 
-  {{ with $d.shows }}
+  {{/* Shows come sorted by season, latest first; each season is a section.
+       A snapshot without any season stays one plain grid. */}}
+  {{ $seasons := slice }}
+  {{ range $d.shows }}{{ $seasons = $seasons | append (.season | default "") }}{{ end }}
+  {{ $seasons = uniq $seasons }}
+  {{ range $season := $seasons }}
+  {{ if $season }}<h2 class="wd-sec">{{ $season }}</h2>
+  {{ else if gt (len $seasons) 1 }}<h2 class="wd-sec">Season not known</h2>{{ end }}
   <div class="wd-grid">
-    {{ range . }}
+    {{ range $d.shows }}{{ if eq (.season | default "") $season }}
     <div class="wd-card wd-poster">
       {{ if .cover }}<img src="{{ .cover }}" alt="{{ .title }}" loading="lazy">
       {{ else }}<div class="wd-ph">{{ substr .title 0 1 }}</div>{{ end }}
@@ -87,7 +94,7 @@
         <div class="wd-pct">{{ .watched }} / {{ .total }} eps · {{ .pct }}%</div>
       </div>
     </div>
-    {{ end }}
+    {{ end }}{{ end }}
   </div>
   {{ end }}
 
